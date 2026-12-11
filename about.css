@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+}
+.navbar { /*i referenced this for the navbar construction but didnt use float:https://www.w3schools.com/howto/howto_js_topnav.asp*/
+    display: flex; /*default is: everything is from left to right, stays on one line, packed at the start, stretch to fill the cross/vertical axis(make the linkes as tall as the bar)*/
+    background-color: #000000;
+    margin-bottom: 100px;
+}
+.navbar a{ /* 'a' targets the links*/
+    flex: 1;/*flex has 3 properties, grow, shrink, and starting size. default is no growth(0), shrink if needed(1), and auto for the starting size(based on the item). flex: 1 makes it have growth, which makes the links evenly spaced out*/
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration:none;
+    font-size: 18px;
+    font-weight: 700;/*700 is usually the threshold for being considered bold*/
+}
+/* Change the color of links on hover */
+.navbar a:hover {
+  background-color: #ffffff;
+  color: black;
+}
+/* Add a color to the current link */
+.navbar a.current {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+body { /*there is a default margin of 8px on body, so if i dont set this there is a white border/space around my nav bar*/
+    margin: 0;
+    text-align: center;
+    font-family:"Montserrat", sans-serif;
+}
+img{
+    display:block;/*makes img its own block*/
+    margin: 30px auto;/*makes it split leftover space evenly left n right*/
+    max-width: 500px;
+    max-height: 550px;/*adding both max width and height makes the pic change size without changing its aspect ratio*/
+}
+h1{
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+p{
+    margin: 25px 300px;
+    font-size: 17px;
+}
+footer {
+    text-align: center;
+    background-color: #242424;
+    display: flex;
+    padding: 50px;
+    justify-content: space-around; /*flexbox property that makes the contents have equal leftover space between each other and the sides, justify content is along main axisy*/
+    text-decoration:none;
+}
+footer p{ /*gets rid of the margin from p*/
+    margin: 0;
+    color:#ffffff;
+}
+footer a{
+    color:#ffffff;
+}

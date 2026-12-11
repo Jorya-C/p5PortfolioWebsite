@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+.navbar { 
+    display: flex; 
+    background-color: #000000;
+    margin-bottom: 100px;
+}
+.navbar a{
+    flex: 1;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration:none;
+    font-size: 18px;
+}
+.navbar a:hover {
+  background-color: #ffffff;
+  color: black;
+}
+.navbar a.current {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+body { 
+    margin: 0;
+    text-align: center;
+    font-family:"Montserrat", sans-serif;
+}
+h1{
+    font-size: 40px;
+}
+p{
+     margin: 25px 300px;
+    font-size: 17px;
+}
+footer {
+    text-align: center;
+    background-color: #242424;
+    display: flex;
+    justify-content: space-around;
+    text-decoration:none;
+    padding: 50px;
+    margin-top: auto;
+}
+footer p{
+    margin: 0;
+    color:#ffffff;
+}
+footer a{
+    color:#ffffff;
+}
+/*scroll tutorial https://www.youtube.com/watch?v=IESoUbWJF48*/
+.galleryWrapper{
+  padding: 1rem;/*1 rem is 16px*/
+  height: 90vh;
+  width: 85vw;
+  margin: auto;
+}
+.imageContainer::-webkit-scrollbar{
+  display: none; /*hides in chrome safari edge*/
+}
+.imageContainer{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;/*hide bar in firefox*/
+  padding-inline: 30vw; /*adds a space before the first image to center it*/
+}
+.imageContainer img{
+  height: 80vh;
+  width: auto;/*keeps pics proportional cuz height is fixed*/
+  flex-shrink: 0;
+  scroll-snap-align: center;
+}
